@@ -1,0 +1,14 @@
+.success-box {
+  max-width: 500px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 16px;
+  border: none;
+  background: green;
+  color: white;
+  cursor: pointer;
+}

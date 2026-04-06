@@ -1,0 +1,9 @@
+<h2>RetailApp</h2>
+
+<div class="login-box">
+  <input type="email" [(ngModel)]="email" placeholder="Enter Email" />
+  <input type="password" [(ngModel)]="password" placeholder="Enter Password" />
+  <button (click)="login()">Login</button>
+
+  <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+</div>

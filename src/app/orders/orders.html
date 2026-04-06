@@ -1,0 +1,21 @@
+<h2>Your Orders</h2>
+
+<div *ngIf="orders.length === 0">
+  <p>No orders placed yet.</p>
+</div>
+
+<div class="order-card" *ngFor="let order of orders">
+  <p><strong>Order ID:</strong> {{ order.id }}</p>
+  <p><strong>Customer:</strong> {{ order.customerName }}</p>
+  <p><strong>Address:</strong> {{ order.address }}</p>
+  <p><strong>Phone:</strong> {{ order.phone }}</p>
+  <p><strong>Status:</strong> {{ order.status }}</p>
+  <p><strong>Date:</strong> {{ order.date }}</p>
+  <p><strong>Total Amount:</strong> ₹{{ order.total }}</p>
+
+  <div *ngFor="let item of order.items" class="order-item">
+    <p>- {{ item.name }} | Qty: {{ item.quantity }} | ₹{{ item.price }}</p>
+  </div>
+
+  <button (click)="reorder(order)">Quick Reorder</button>
+</div>

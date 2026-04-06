@@ -1,0 +1,24 @@
+<h2>Promotions & Offers</h2>
+
+<div class="section">
+  <h3>Coupons</h3>
+  <div class="card" *ngFor="let coupon of coupons">
+    <p><strong>Code:</strong> {{ coupon.code }}</p>
+    <p><strong>Offer:</strong> {{ coupon.discount }}</p>
+    <p><strong>Valid Till:</strong> {{ coupon.validTill }}</p>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Loyalty Points</h3>
+  <div class="card">
+    <p>You have <strong>{{ loyaltyPoints }}</strong> loyalty points.</p>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Seasonal Offers</h3>
+  <div class="card" *ngFor="let offer of seasonalOffers">
+    <p>{{ offer }}</p>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<h2>Your Cart</h2>
+
+<div *ngIf="cart.length === 0">
+  <p>No items in cart.</p>
+</div>
+
+<div *ngFor="let item of cart" class="cart-card">
+  <p><strong>Product:</strong> {{ item.name }}</p>
+  <p><strong>Price:</strong> ₹{{ item.price }}</p>
+  <p><strong>Quantity:</strong> {{ item.quantity }}</p>
+  <p><strong>Total:</strong> ₹{{ item.price * item.quantity }}</p>
+</div>
+
+<div *ngIf="cart.length > 0" class="cart-total">
+  <h3>Grand Total: ₹{{ total }}</h3>
+  <button (click)="goToCheckout()">Proceed to Checkout</button>
+  <button (click)="clearCart()">Clear Cart</button>
+</div>
